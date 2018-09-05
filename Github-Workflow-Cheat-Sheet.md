@@ -3,9 +3,10 @@ Here are some common tasks in git/github
 ### Starting the day
 "Wait. Am I up to date on whatever has happened since last I sat down to code?"
 
-Figure out where I was:
+Figure out where I was, :
 ```
-git branch            # check what branch I'm currently on. Make a note of this {my_branch}
+git status            # anything I forgot to commit? If so, do a `git commit`
+git branch            # check what branch I'm currently on; i.e. {my_branch}
 git checkout master   # leave whatever branch I was on
 git fetch origin      # check my own repo to make sure I didn't do work on my laptop last night
 ```
