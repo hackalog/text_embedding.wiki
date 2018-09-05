@@ -11,7 +11,7 @@ git commit ...     # Commit work in progress
 Did I do work elsewhere?
 ```
 git checkout master   # leave whatever branch I was on
-git fetch origin      # check my own repo to make sure I didn't do work on my laptop last night
+git fetch origin      # Did I do work from home last night?
 ```
 
 Anything happening upstream?
