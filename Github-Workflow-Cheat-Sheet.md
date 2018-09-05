@@ -1,16 +1,20 @@
 Here are some common tasks in git/github
 
 ### Starting the day
-"Wait. Am I up to date on whatever has happened since last I sat down to code?"
-
-Figure out where I was, :
+"Wait. Where was I? What was I doing?"
 ```
-git status            # anything I forgot to commit? If so, do a `git commit`
-git branch            # check what branch I'm currently on; i.e. {my_branch}
+git branch         # check what branch I'm currently on; i.e. {my_branch}
+git status         # anything I forgot to commit? If so...
+git commit ...     # Commit work in progress
+```
+
+Did I do work elsewhere?
+```
 git checkout master   # leave whatever branch I was on
 git fetch origin      # check my own repo to make sure I didn't do work on my laptop last night
 ```
-Now, check the upstream project (ideally, this repo)
+
+Anything happening upstream?
 
 ```
 git fetch upstream          # grab latest changes from upstream
