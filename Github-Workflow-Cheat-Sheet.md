@@ -30,3 +30,6 @@ git checkout {my_branch}
 git merge master
 git push origin {my_branch}
 ```
+Now, get to work. Remember these two rules:
+1. Always work on a branch: `git checkout -b my_branch_name`
+2. If you pushed it **anywhere**, don't `git rebase`
