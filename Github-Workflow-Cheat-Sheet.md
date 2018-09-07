@@ -33,7 +33,8 @@ git push origin {my_branch}
 ```
 Now, get to work. 
 
-
-Remember these two rules:
-1. Always work on a branch: `git checkout -b my_branch_name`
-2. If you pushed it **anywhere**, don't `git rebase`
+## (Git) Life Rules
+1. master is always one of 2 things: the place where I track upstream repo, or be the branch that other people use as their `upstream`.
+2. Always work on a branch: `git checkout -b my_branch_name`
+3. Never push to `master`. Always work on a branch and do a pull request.
+4. If you pushed it **anywhere**, don't `git rebase`
