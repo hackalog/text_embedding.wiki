@@ -1,10 +1,10 @@
+`$ cookiecutter cookiecutter-easydata/`
+`project_name [project_name]: `**`my_project`**
+`repo_name [my_project]: `
+`module_name [src]: `
+`author_name [Your name (or your organization/company/team)]: `**`My Name`**
+`description [A short description of the project.]: This is my project description`
 ```
-$ cookiecutter cookiecutter-easydata/
-project_name [project_name]: *my_project*
-repo_name [my_project]: 
-module_name [src]: 
-author_name [Your name (or your organization/company/team)]: My Name
-description [A short description of the project.]: This is my project description
 Select open_source_license:
 1 - MIT
 2 - BSD-2-Clause
