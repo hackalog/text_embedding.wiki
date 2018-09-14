@@ -1,4 +1,4 @@
 This is the Text Embedding Playground
 
-* [[EasyData]]
+* [[Starting Your EasyData Project]]
 * [[Github Workflow Cheat Sheet]]
