@@ -40,7 +40,7 @@ make create_environment
 source activate my_project
 ```
 If you ever need to add a new conda/pip dependency (and activate it):
-* edit `environment.yml` with your editor of choice
+* edit `environment.yml` and add the dependency
 * `make requirements`
 
 Now Proceed to the [[EasyData Makefile Flow]].
