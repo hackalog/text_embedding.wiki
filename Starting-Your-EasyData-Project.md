@@ -23,18 +23,22 @@ Select python_interpreter:
 1 - python3
 2 - python
 Choose from 1, 2 [1]: <b>&#x21b5;</b>
+
+$ cd my_project
 </pre>
 
 Create a git repo:
-* `git init`
-* `git add .`
-* `git commit -m 'initial cookiecutter-easydata template'`
-
+```
+git init
+git add .
+git commit -m 'initial cookiecutter-easydata template'
+```
 
 The first time you run the project, you will want to create a conda repo. By default, the easydata environment assumes the environment has the same name as your project
-* `make create_environment`
-* `source activate my_project`
-
+```
+make create_environment
+source activate my_project
+```
 If you ever need to add a new conda/pip dependency (and activate it):
 * edit `environment.yml` with your editor of choice
 * `make requirements`
