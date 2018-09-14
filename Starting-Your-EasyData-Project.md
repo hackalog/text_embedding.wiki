@@ -43,3 +43,4 @@ If you ever need to add a new conda/pip dependency (and activate it):
 * edit `environment.yml` with your editor of choice
 * `make requirements`
 
+Now Proceed to the [[EasyData Makefile Flow]].
